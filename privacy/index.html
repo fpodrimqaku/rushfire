@@ -47,7 +47,7 @@
 <li><a href="#data">What information is involved</a></li>
 <li><a href="#display-name">Your display name</a></li>
 <li><a href="#match-data">Match data</a></li>
-<li><a href="#server">The ONLINE server and your IP address</a></li>
+<li><a href="#no-servers">No internet, no servers</a></li>
 <li><a href="#on-device">Data stored on your phone</a></li>
 <li><a href="#permissions">Permissions</a></li>
 <li><a href="#retention">Retention</a></li>
@@ -62,12 +62,13 @@
 <div class="glance" id="at-a-glance">
 <h2>At a glance</h2>
 <ul>
+<li>Rushfire doesn&rsquo;t connect to the internet or to any server.</li>
+<li>In NEARBY play, everything stays on your local Wi-Fi: your display name is visible to nearby phones running Rushfire, and match data goes only to your opponent&rsquo;s phone. Nothing is sent over the internet, to me or to any third party.</li>
 <li>No accounts or sign-in. No ads. No in-app purchases.</li>
 <li>No analytics, no crash reporting, no tracking and no advertising ID.</li>
 <li>I don&rsquo;t sell your data or share it for advertising.</li>
 <li>Rushfire doesn&rsquo;t read your location, contacts, photos, camera or microphone. (Android 12 and older asks for the Location permission only so NEARBY can use Wi-Fi Aware; see <a href="#permissions">Permissions</a>.)</li>
-<li>In NEARBY and ONLINE play, other players see your phone&rsquo;s device name plus a random 3-digit number.</li>
-<li>ONLINE play uses a relay server I run. It sees your IP address only to route the match, keeps data in memory only while you are connected, and writes nothing to logs or a database.</li>
+<li>In NEARBY play, the other player sees your phone&rsquo;s device name plus a random 3-digit number.</li>
 <li>Settings and loadout are stored on your phone only, and removed when you uninstall the app.</li>
 </ul>
 </div>
@@ -76,21 +77,18 @@
 <p>Rushfire is developed by Faton Podrimcaku, an individual developer. For any question about this policy, email <a href="mailto:podrimqakuf@gmail.com">podrimqakuf@gmail.com</a>.</p>
 
 <h2 id="data">What information is involved</h2>
-<p>Rushfire has no accounts, so I don&rsquo;t ask for your name, email or any sign-in. The only personal-looking information the game handles is the display name described below, your IP address when you play ONLINE, and gameplay data during a multiplayer match. Solo play against the bot sends nothing to anyone.</p>
+<p>Rushfire has no accounts, so I don&rsquo;t ask for your name, email or any sign-in. The only personal-looking information the game handles is the display name described below, and gameplay data during a NEARBY match. Both stay on your local Wi-Fi: your name is visible to nearby phones running Rushfire, and match data goes only to your opponent&rsquo;s phone. Nothing goes over the internet. Solo play against the bot sends nothing to anyone.</p>
 
 <h2 id="display-name">Your display name</h2>
-<p>In NEARBY and ONLINE play, each player appears to others as their <strong>phone&rsquo;s device name plus a random 3-digit number</strong>, for example &ldquo;Alex&rsquo;s iPhone 427&rdquo;. The random number is created on your phone and saved there.</p>
-<ul>
-<li><strong>NEARBY:</strong> your name is announced on the local Wi-Fi network (Bonjour on iPhone, Wi-Fi Aware on Android) while the NEARBY screen is open, so other phones running Rushfire nearby can see it.</li>
-<li><strong>ONLINE:</strong> your name is sent to the Rushfire server to match players, and passed on to your opponent.</li>
-</ul>
+<p>In NEARBY play, each player appears to the other as their <strong>phone&rsquo;s device name plus a random 3-digit number</strong>, for example &ldquo;Alex&rsquo;s iPhone 427&rdquo;. The random number is created on your phone and saved there.</p>
+<p>Your name is announced on the local Wi-Fi network (Bonjour on iPhone, Wi-Fi Aware on Android) while the NEARBY screen is open, so other phones running Rushfire nearby can see it, and it is shown to your opponent. It is not sent anywhere else.</p>
 <p>Your device name can contain your real name. You can change what others see by renaming your phone. On iPhone: Settings &gt; General &gt; About &gt; Name. On Android: Settings &gt; About phone &gt; Device name (wording varies by manufacturer).</p>
 
 <h2 id="match-data">Match data</h2>
-<p>During a multiplayer match the game sends gameplay data to the other phone: positions, aim, shots, hits, the chosen map, weapon and skin. In NEARBY this goes directly over local Wi-Fi. In ONLINE it goes through the server. It is used only to run the match and is not stored.</p>
+<p>During a NEARBY match the game sends gameplay data directly to the other phone over local Wi-Fi: positions, aim, shots, hits, the chosen map, weapon and skin. It is used only to run the match and is not stored. Both phones need the same version of the game, and phones on different versions refuse each other.</p>
 
-<h2 id="server">The ONLINE server and your IP address</h2>
-<p>ONLINE play connects to a relay server run by me. Like any internet connection, the server receives your phone&rsquo;s IP address, and uses it only to route match traffic while you are connected. The server does not write IP addresses, names or match data to logs or a database. It keeps them in memory only while you are connected. The server runs on rented hosting, and the hosting provider may keep standard network records under its own policy.</p>
+<h2 id="no-servers">No internet, no servers</h2>
+<p>Rushfire does not connect to the internet or to any server, and I run no servers for it. Nothing is sent to me or to any third party: the only data that leaves your phone goes to nearby phones during NEARBY, as described above. NEARBY works over a direct local Wi-Fi link between the two phones.</p>
 
 <h2 id="on-device">Data stored on your phone</h2>
 <p>Settings, loadout choices and the random 3-digit number are stored only on your phone, in the app&rsquo;s local storage. They are deleted when you uninstall the app.</p>
@@ -102,19 +100,19 @@
 <tr><td>iPhone</td><td>Local Network</td><td>To find and connect to nearby phones for NEARBY duels. Only used while NEARBY is open.</td></tr>
 <tr><td>Android 13 and newer</td><td>Nearby Wi-Fi devices</td><td>For NEARBY. Declared as not used to derive location.</td></tr>
 <tr><td>Android 12 and older</td><td>Location</td><td>Android requires the location permission to use Wi-Fi Aware on these versions. Rushfire never reads, stores or sends your location.</td></tr>
-<tr><td>Android</td><td>Internet and network state</td><td>Online play, and checking whether you are connected.</td></tr>
+<tr><td>Android</td><td>Internet and network state</td><td>Android needs these to open the local Wi-Fi connection to the other phone. Rushfire doesn&rsquo;t use the internet.</td></tr>
 <tr><td>Android</td><td>Vibrate</td><td>Haptic feedback when you land a hit.</td></tr>
 </tbody></table>
 <p>iPhone haptics need no permission.</p>
 
 <h2 id="retention">Retention</h2>
-<p>Nothing about players is kept on any server after they disconnect.</p>
+<p>There are no developer servers, so nothing about players is kept anywhere except on their own phone.</p>
 
 <h2 id="children">Children</h2>
 <p>Rushfire contains cartoon shooting violence and is not directed at children under 13. I don&rsquo;t knowingly collect personal information from children. Parents who have questions can email <a href="mailto:podrimqakuf@gmail.com">podrimqakuf@gmail.com</a>.</p>
 
 <h2 id="rights">Your rights and deleting data</h2>
-<p>Because nothing is stored off your phone, there is normally nothing to delete on a server. Uninstalling the app removes all local data. You can still email me with any privacy request or question, including requests under laws such as the GDPR, UK GDPR or CCPA. I aim to reply within 30 days.</p>
+<p>Because nothing is stored off your phone, there is nothing for me to delete. Uninstalling the app removes all local data. You can still email me with any privacy request or question, including requests under laws such as the GDPR, UK GDPR or CCPA. I aim to reply within 30 days.</p>
 
 <h2 id="website">This website</h2>
 <p>This website uses no cookies, no analytics and no trackers. It is hosted on GitHub Pages. GitHub may log visitors&rsquo; IP addresses for security, under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.</p>
@@ -124,6 +122,7 @@
 
 <h2 id="changes">Changes to this policy</h2>
 <p>Updates are posted on this page with a new effective date. Significant changes will also be noted in the app&rsquo;s update notes.</p>
+<p>If a later update adds online play, sign-in (for example Game Center or Google Play Games) or any other service, I will update this policy before that update is released.</p>
 
 <h2 id="contact">Contact</h2>
 <p>Faton Podrimcaku<br>Email: <a href="mailto:podrimqakuf@gmail.com">podrimqakuf@gmail.com</a></p>
