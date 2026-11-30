@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fpodrimqaku.github.io/rushfire/sitemap.xml
